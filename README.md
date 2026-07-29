@@ -37,6 +37,8 @@ Unityで制作した3Dアクションゲームです。
 ![](Screenshot1.png)
 ![](Screenshot2.png)
 
-## ライセンス
 
-学習目的で制作した作品です。
+授業で制作した作品です。
+
+##プレイ動画
+[ゲームプレイ動画はこちら](https://youtu.be/2GFIGitg2KA)
